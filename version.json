@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "3.7.6",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.7.6.apk.b64",
-  "sha256": "4fb84900ff7687bb1b3e2fad2bcfbb2eb6def541b85909975cfeab5c9d8d11df",
-  "notes": "إصلاح كارت قفل وقت النوم: كل الخانات ظاهرة بعناوين، والوقت بيتختار من ساعة جاهزة."
+  "versionCode": 21,
+  "versionName": "3.7.7",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.7.7.apk.b64",
+  "sha256": "2157781af050d56367e0fc60f04584d3a14cae0f8fc6d5deb8fc7793248432b6",
+  "notes": "المفضلة فوق خالص في التطبيقات، إصلاح وقت الاستخدام، وتركيز واضح في لوحة أرقام القفل."
 }
