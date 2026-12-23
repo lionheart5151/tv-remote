@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "3.7.4",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.7.4.apk.b64",
-  "sha256": "9af00607bab75421606c3e9eaa1516fbbbdb8866c23595bf3c241f69b3d95746",
-  "notes": "اختيار بين 3 لانشرات، إصلاح رسالة Allow USB debugging، وتحديث من داخل التطبيق."
+  "versionCode": 19,
+  "versionName": "3.7.5",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.7.5.apk.b64",
+  "sha256": "ee7f75e94484f87f618f86f0c6490f88d9988e26bcd82fa384fc932174359bb6",
+  "notes": "قائمة برامج بأسماء وأيقونات حقيقية، قفل وقت النوم بكلمة سر، مدة يومية للطفل، ووقت استخدام كل برنامج."
 }
