@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "3.7.8",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.7.8.apk.b64",
-  "sha256": "d63ed615cc8660994e27b6599c56744eca7b6943991030dd80b34c2ba2a3fb9e",
-  "notes": "إصلاح تثبيت القفل على البوكس أندرويد 9، وحفظ إعدادات القفل حتى لو التثبيت فشل."
+  "versionCode": 23,
+  "versionName": "3.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.8.0.apk.b64",
+  "sha256": "d9d4b72118d58a6a9c44aa2a8c60d67ce28090751ff93029e5f8fbc1c113df12",
+  "notes": "وضع أطفال، حجب إعلانات، Aptoide، مدير تطبيقات، Watch It خفيف، لوحة تحكم، صيانة ليلية، بلاطة إعدادات سريعة واتصال تلقائي."
 }
