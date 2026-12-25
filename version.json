@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "3.9.4",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.4.apk.b64",
-  "sha256": "d4164886f8e97ba13e849e77a50e18b02efc8f1647b789c72b18a8c0f1ad3dfb",
-  "notes": "جديد «ابعت للبوكس»: ملفات وبرامج وفيديو وموسيقى من موبايلك للبوكس، وحتى برنامج متثبت على موبايلك مع فحص توافق قبل الإرسال. وكمان زر «إصلاح الكاست»، ومانع إعلانات أقوى مع فحص صريح، وأيقونة بلاطة جديدة ما بتنورش غير وانت متصل، وقطع اتصال في الويدجت وتحت الأجهزة المقترنة."
+  "versionCode": 29,
+  "versionName": "3.9.5",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.5.apk.b64",
+  "sha256": "de1d7028f3b2d1e4dfd2ad760d9c9259cd72d898129e6c57b41a3f1a99d4ffc0",
+  "notes": "البحث التلقائي بس على واي فاي LION أو WE_EA8F26 ولمدة دقيقتين، المطور ما بيبدّلش البوكس لوحده، أسماء الأجهزة ثابتة وتقدر تغيّرها بدوسة مطوّلة، وماوس واي فاي بسهم على الشاشة من غير اقتران بلوتوث."
 }
