@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "3.9.6",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.6.apk.b64",
-  "sha256": "ac3d7482ed3dfac4c1def1ea5b23939cc034a36482c59c628587437a47bb46ba",
-  "notes": "لاقط لينكات بأيقونة عائمة فوق البرامج: دوسها عند الفيلم تلقط الرابط أو الاسم وتبعته للبوكس حتى لو البرنامج مفيهوش share. وإصلاح تنزيل Aptoide بتقدم وسبب فشل واضح وإعادة محاولة."
+  "versionCode": 31,
+  "versionName": "3.9.7",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.7.apk.b64",
+  "sha256": "099ed1e928046da8730a5287aea8df9774c7ce02e8784b3747eda1c231e40a81",
+  "notes": "إصلاح لاقط لينكات: بيلقط من أي مكان صفحة ويب أو أي برنامج ويحط الرابط في مكان الرابط عشان تراجعه وتبعته للبوكس، مع رد واضح كل دوسة. وإصلاح نسب تنزيل Aptoide والنقل للبوكس: ما ترجعش لورا ولا تبقى سالبة، والتنزيل بيكمل من مكان ما وقف."
 }
