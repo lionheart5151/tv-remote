@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.9.2",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.2.apk.b64",
-  "sha256": "a076daf818cec60f6f19210bc66e44c9907b2a8b1af87b28f40441b83bff60d1",
-  "notes": "الإشعار كله سطر أزرار تحكم واحد من غير كلام ولا أيقونة كبيرة، الويدجت فيه تقديم وترجيع ومؤقت 15 و30 و45 فوق جنب متصل بـ بنفس الحجم، وإصلاح بحث Aptoide TV عشان أي برنامج تدور عليه يظهر."
+  "versionCode": 27,
+  "versionName": "3.9.3",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.3.apk.b64",
+  "sha256": "ce6a7da6cecd37874726f7ba69098adeafe42fa810d92e8252722cd066a0a575",
+  "notes": "جديد «فيديوهاتي»: اختر فيديوهات كاميرا موبايلك أو شاركها من المعرض وتشتغل على شاشة البوكس بجودتها الأصلية على الواي فاي، مع مشغّل صغير بيتثبت على البوكس لوحده وتحكم بالريموت والموبايل. وكمان أيقونات الإشعار بقت واضحة والويدجت أصغر."
 }
