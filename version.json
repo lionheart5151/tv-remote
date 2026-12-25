@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.9.1",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.1.apk.b64",
-  "sha256": "eba35b1b5792060fbd508b95caaf3554746c9e4e3b1c7101e0f55d7a1c558b6c",
-  "notes": "أيقونات المفضلة تظهر لوحدها، إشعار عملي بأيقونة ريموت وأزرار صوت وتشغيل، بلاطة بنفس الأيقونة، زرار تفعيل/إيقاف جنب وقت النوم والصحيان كل واحد لوحده، برامج النظام في وضع الأطفال عشان يوتيوب، أيقونة قفل البوكس shutdown، ويدجت تشغيل/كتم/صوت ومؤقت 30 دقيقة، وإرسال رابط من الموبايل يشتغل على البوكس."
+  "versionCode": 26,
+  "versionName": "3.9.2",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.2.apk.b64",
+  "sha256": "a076daf818cec60f6f19210bc66e44c9907b2a8b1af87b28f40441b83bff60d1",
+  "notes": "الإشعار كله سطر أزرار تحكم واحد من غير كلام ولا أيقونة كبيرة، الويدجت فيه تقديم وترجيع ومؤقت 15 و30 و45 فوق جنب متصل بـ بنفس الحجم، وإصلاح بحث Aptoide TV عشان أي برنامج تدور عليه يظهر."
 }
