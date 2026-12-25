@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.8.0.apk.b64",
-  "sha256": "d9d4b72118d58a6a9c44aa2a8c60d67ce28090751ff93029e5f8fbc1c113df12",
-  "notes": "وضع أطفال، حجب إعلانات، Aptoide، مدير تطبيقات، Watch It خفيف، لوحة تحكم، صيانة ليلية، بلاطة إعدادات سريعة واتصال تلقائي."
+  "versionCode": 24,
+  "versionName": "3.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.0.apk.b64",
+  "sha256": "4122567bbf48aa56ee7c3cfb02cb83be806768da9b92f525919a3c3bf84da972",
+  "notes": "مؤقت نوم من البوكس نفسه، اتصال واحد واحد بين الأجهزة مع حالة واضحة فوق، الاتصال يفضل شغال وانت في برنامج تاني، مدير برامج نظام كامل مع الرجوع للوضع الأصلي، علامة وقت النوم والصحيان، إصلاح تكرار المفضلة وتبديل أزرار الريموت."
 }
