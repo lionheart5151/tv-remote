@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.4",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.4.apk.b64",
-  "sha256": "bc4b05e28e588b7929861d90abb5683d3c264ef7f6e6288697f53ad1067a78e2",
-  "notes": "المقارنة اتقفلت على خط we بس بنفس شكل المحاكاة: خط we مختار وخط orange بره المقارنة، والحكم اللي فوق/اللي تحتها من نفس الخط."
+  "versionCode": 7,
+  "versionName": "1.1.5",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.5.apk.b64",
+  "sha256": "78a2b5f7572cd5856fc8e5b063631ddb18ed008067ec75cea2d23b6eb3a59a2b",
+  "notes": "البحث اتقفل على خط we بس: «ابحث دلوقتي» نتائجه WE فقط والحكم «الأقوى على خط we»، من غير Orange."
 }
