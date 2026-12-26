@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.7",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.7.apk.b64",
-  "sha256": "ee105aec8ac8f4c13a2cf37b3796bcaab70fcfe7af6e442887817dbeed92989a",
-  "notes": "خانتان للشبكة ومقارنة تحتها: خانه ١ وخانه ٢ فاضيتان عند الفتح، دوس أي خانه واختار الشبكة فتظهر كل حاجه عنها في جدولها، وبعد ملء الخانتين دوس مقارنه. كله على خط we بس."
+  "versionCode": 10,
+  "versionName": "1.1.8",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.8.apk.b64",
+  "sha256": "e2443789a9a174cfde2647fa38ab76a6582c64445c16140403f5ec5f4db70bfc",
+  "notes": "إصلاح تسجيل بيانات الخانتين: بعد اختيار الشبكة والرجوع تظهر «بنسجل قراءة الشبكه...» داخل الخانه ومحاولات دورية لحد اكتمال التسجيل، فتتملى بياناتها في جدولها، ولو فشل يظهر السبب داخل الخانه مع زرار «سجّل دلوقتي». كله على خط we بس."
 }
