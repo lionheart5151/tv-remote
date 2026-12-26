@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.1.apk.b64",
-  "sha256": "7321e7a13c22ad1b70f6d584fbade320760608b4dca0398bb8c1c24cd825ee03",
-  "notes": "أول نسخة تحديثها الداخلي شغال: من هنا ورايح التحديث من جوه البرنامج نفسه."
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.2.apk.b64",
+  "sha256": "8f5d0b396c29b7c88633dbb222d9cda89ba422bf144497d4d116160ae249f6a8",
+  "notes": "اتشال Private DNS من البرنامج، والمقارنة بقت أبسط: زرار واحد «قارن الشبكتين» والحكم يطلع لوحده. التحديث الداخلي شغال."
 }
