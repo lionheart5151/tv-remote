@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "xpiB64Url": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-videotobox/m_VideoToBox-1.0.0.xpi.b64",
+  "sha256": "40a8875fc39c9ad95bed6b751e3011e51af23eb18f0f956e92ef51b533394b7e",
+  "notes": "m_VideoToBox: لقط رابط الفيديو المباشر من Firefox وإرساله للبوكس."
+}
