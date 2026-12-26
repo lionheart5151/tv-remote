@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.5",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.5.apk.b64",
-  "sha256": "78a2b5f7572cd5856fc8e5b063631ddb18ed008067ec75cea2d23b6eb3a59a2b",
-  "notes": "البحث اتقفل على خط we بس: «ابحث دلوقتي» نتائجه WE فقط والحكم «الأقوى على خط we»، من غير Orange."
+  "versionCode": 8,
+  "versionName": "1.1.6",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.6.apk.b64",
+  "sha256": "1ee766dd173ad6ea7508927993c46ad78c239391cbf8dd603a4ca4e28443b93b",
+  "notes": "الشبكة بقت في مكان واحد: الحالية والبحث والمقارنة في كارت واحد، وبنفس تسلسل المحاكاة: اختار الشبكه اللي فوق، اختيار الشبكات وتسجيل قراءتها، اختار الشبكه التانيه اللي تحت وتسجيل قراءتها، وبعدها الحكم اللي فوق أقوى ولا اللي تحت. كله على خط we بس."
 }
