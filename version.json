@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "3.9.12",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.12.apk.b64",
-  "sha256": "5d5faa691ad8a7a85656d0a30587eec0878b581ffb20c6b63f82b61d4df5d87c",
-  "notes": "الفيديو أو الرابط اللي تبعته للبوكس يشتغل على VLC اللي على البوكس (اختيار «VLC على البوكس» / «مشغّل ريموت عبدو» في كروت فيديوهاتي وابعت للبوكس والرابط، ولو VLC مش متثبت يشتغل على مشغّل ريموت عبدو ويجهزلك بحث VLC في Aptoide). أول صفحة بتاعة الاتصال رجعت مفتوحة زي الأول مش مقفولة على نفسها. والكلام بقى بيفرّق بوضوح بين «قفل بباسورد» و«قفل باور» في كل البرنامج."
+  "versionCode": 37,
+  "versionName": "3.9.13",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.13.apk.b64",
+  "sha256": "003a473ad04384c8fa2733a2c6f1b8b7bddce5ec4e9d310f8acd44d703955c70",
+  "notes": "خانة الريموت رجعت مفتوحة زي صفحة الاتصال مش مقفولة على نفسها. وكل خاصية بتحفظ وضعها: اللي تقفله يفضل مقفول واللي تفتحه يفضل مفتوح لما ترجع للبرنامج."
 }
