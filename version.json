@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "3.9.13",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.13.apk.b64",
-  "sha256": "003a473ad04384c8fa2733a2c6f1b8b7bddce5ec4e9d310f8acd44d703955c70",
-  "notes": "خانة الريموت رجعت مفتوحة زي صفحة الاتصال مش مقفولة على نفسها. وكل خاصية بتحفظ وضعها: اللي تقفله يفضل مقفول واللي تفتحه يفضل مفتوح لما ترجع للبرنامج."
+  "versionCode": 38,
+  "versionName": "3.9.14",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.14.apk.b64",
+  "sha256": "dae8b961533b28732ad23a263f62c50f2670e90d028146cb63e73e62340af10b",
+  "notes": "باسورد الأسهم الماستر: ٣ أو ٤ أسهم بالريموت، مش بتظهر على شاشة البوكس (نقط بس) عشان الطفل ما يحفظهاش، وهو الماستر لكل قفل بباسورد. وتقدر تحفظ باسورد جديد من البرنامج من غير القديم لو نسيته. وصفحة المؤقت اتقسمت: قفل باور لوحده وقفل بباسورد لوحده."
 }
