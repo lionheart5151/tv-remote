@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.6",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.6.apk.b64",
-  "sha256": "1ee766dd173ad6ea7508927993c46ad78c239391cbf8dd603a4ca4e28443b93b",
-  "notes": "الشبكة بقت في مكان واحد: الحالية والبحث والمقارنة في كارت واحد، وبنفس تسلسل المحاكاة: اختار الشبكه اللي فوق، اختيار الشبكات وتسجيل قراءتها، اختار الشبكه التانيه اللي تحت وتسجيل قراءتها، وبعدها الحكم اللي فوق أقوى ولا اللي تحت. كله على خط we بس."
+  "versionCode": 9,
+  "versionName": "1.1.7",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/m-networkscan/m_NetworkScan-v1.1.7.apk.b64",
+  "sha256": "ee105aec8ac8f4c13a2cf37b3796bcaab70fcfe7af6e442887817dbeed92989a",
+  "notes": "خانتان للشبكة ومقارنة تحتها: خانه ١ وخانه ٢ فاضيتان عند الفتح، دوس أي خانه واختار الشبكة فتظهر كل حاجه عنها في جدولها، وبعد ملء الخانتين دوس مقارنه. كله على خط we بس."
 }
