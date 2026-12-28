@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "3.9.23",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.23.apk.b64",
-  "sha256": "9bbefd96a91e1a937feec225f45ab0b190f90b006c13e686e4b432274bd70ae5",
-  "notes": "إصلاح تثبيت البرامج المتقسمة على البوكس: أجزاء البرنامج بقت توصل لخدمة التثبيت مباشرة بدل ما تقرأها هي من مجلد التنزيلات، لأن حماية البوكس كانت بتمنع القراءة وبتطلع avc denied. بعد التحديث ابعت ملف TOD تاني، المفروض أجزاؤه الخمسة تتثبت مرة واحدة."
+  "versionCode": 48,
+  "versionName": "3.9.24",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.24.apk.b64",
+  "sha256": "7712d2b5b5b1de101afe987014df60f9effee8d302bb4aa96d2f2935fd784e9f",
+  "notes": "جديد: زرار حذف برنامج حجب الإعلانات من البوكس في كارت الحجب، وكارت تشخيص في المطور «سبب قفل آخر برنامج» بيقرأ سبب قفل TOD من سجل البوكس نفسه بتقرير منضّف تقدر تنسخه وتبعته."
 }
