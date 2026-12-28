@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "3.9.22",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.22.apk.b64",
-  "sha256": "986bacab5f60d83f0d83bbe2e0c8580197be3287368fa85e97be0fb622491b53",
-  "notes": "إصلاح تثبيت البرامج المتقسمة على البوكس (.apks/.apkm/.xapk والبرامج المبعوتة من الموبايل): التثبيت بقى بجلسة تثبيت صحيحة بدل أمر install-multiple اللي البوكس ما يعرفوش وكان بيرد Unknown command. بعد التحديث ابعت ملف TOD تاني، المفروض أجزاؤه الخمسة تتثبت مرة واحدة."
+  "versionCode": 47,
+  "versionName": "3.9.23",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/tv-remote/main/tv-remote-abdo-v3.9.23.apk.b64",
+  "sha256": "9bbefd96a91e1a937feec225f45ab0b190f90b006c13e686e4b432274bd70ae5",
+  "notes": "إصلاح تثبيت البرامج المتقسمة على البوكس: أجزاء البرنامج بقت توصل لخدمة التثبيت مباشرة بدل ما تقرأها هي من مجلد التنزيلات، لأن حماية البوكس كانت بتمنع القراءة وبتطلع avc denied. بعد التحديث ابعت ملف TOD تاني، المفروض أجزاؤه الخمسة تتثبت مرة واحدة."
 }
